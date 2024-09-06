@@ -1,5 +1,4 @@
-# © 2024 MeirG9
-# Email: MeirGarada@gmail.com
+# © 2024 
 # All rights reserved.
 
 # This code is part of a teaching example for object-oriented programming concepts.
