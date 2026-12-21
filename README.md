@@ -1,46 +1,35 @@
 # OOP Teaching Examples
 
-This repository contains a series of Python code examples designed to teach Object-Oriented Programming (OOP) concepts. Each stage introduces a new concept, building on the previous one to gradually increase understanding and complexity.
+[![CI](https://github.com/MeirG9/OOP-Teaching-Examples/actions/workflows/ci.yml/badge.svg)](https://github.com/MeirG9/OOP-Teaching-Examples/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+Progressive Python code examples illustrating core **Object-Oriented Programming (OOP)** concepts. Each standalone script builds on the previous stage to keep concepts focused and easy to run.
 
 ## Stages
 
-### Stage 1: Basic Object-Oriented Programming
-This stage introduces the basics of OOP, including class and object creation.
+| Stage | Concept | File |
+| :---: | :--- | :--- |
+| 1 | Classes & Objects | [Basic OOP.py](Basic%20OOP.py) |
+| 2 | Inheritance | [Inheritance.py](Inheritance.py) |
+| 3 | Abstract Base Classes | [Abstract%20Class.py](Abstract%20Class.py) |
+| 4 | Polymorphism | [Polymorphism.py](Polymorphism.py) |
+| 5 | Encapsulation & Composition | [Encapsulation%20and%20Composition.py](Encapsulation%20and%20Composition.py) |
+| 6 | Full Combined Example | [All%20Features%20Together.py](All%20Features%20Together.py) |
+| Bonus | Magic / Dunder Methods | [Magic%20methods.py](Magic%20methods.py) |
 
-[View Code](https://github.com/MeirG9/OOP-Teaching-Examples/blob/main/Basic%20OOP.py)
+## Quick Start
 
-### Stage 2: Inheritance
-This stage demonstrates inheritance, showing how a class can inherit attributes and methods from another class.
+Requires Python 3.10+. Run any stage directly:
 
-[View Code](https://github.com/MeirG9/OOP-Teaching-Examples/blob/main/Inheritance.py)
+```bash
+python "Basic OOP.py"
+python "All Features Together.py"
+```
 
-### Stage 3: Abstract Class
-This stage introduces abstract classes and methods, explaining how to define and use them.
+## Security
 
-[View Code](https://github.com/MeirG9/OOP-Teaching-Examples/blob/main/Abstract%20Class.py)
+See [SECURITY.md](SECURITY.md).
 
-### Stage 4: Polymorphism
-This stage covers polymorphism, showing how methods can be overridden in derived classes to provide specific implementations.
+## License
 
-[View Code](https://github.com/MeirG9/OOP-Teaching-Examples/blob/main/Polymorphism.py)
-
-### Stage 5: Encapsulation and Composition
-This stage explains encapsulation and composition, demonstrating how to use private attributes, getter and setter methods, and how to compose objects.
-
-[View Code](https://github.com/MeirG9/OOP-Teaching-Examples/blob/main/Encapsulation%20and%20Composition.py)
-
-### Final Stage: All Features Together
-This final stage combines all the features into a comprehensive example, illustrating how they work together in a complete program.
-
-[View Code](https://github.com/MeirG9/OOP-Teaching-Examples/blob/main/All%20Features%20Together.py)
-
-### Bonus Stage: Magic methods
-Important special methods (also known as “magic methods” or “dunder methods”) in Python that can enhance the functionality of classes
-
-[View Code](https://github.com/MeirG9/OOP-Teaching-Examples/blob/main/Magic%20methods.py)
-
-## kahoot quiz
-[Link](https://create.kahoot.it/share/oop/f49d5048-4472-4532-bac6-e3bb4935780d)
-
-## Contact
-For any questions, please contact me.
+Released under the [MIT License](LICENSE).
